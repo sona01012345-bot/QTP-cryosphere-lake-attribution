@@ -1,6 +1,8 @@
 .gitignore
 CITATION.cff
+GITHUB_UPDATE_GUIDE.md
 LICENSE.md
+MANIFEST.txt
 README.md
 data/Data_Quality_Flags.csv
 data/QTP_cryosphere_lake_attribution_dataset_v1.xlsx

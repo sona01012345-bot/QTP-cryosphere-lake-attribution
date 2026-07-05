@@ -44,9 +44,13 @@ Potential ground-ice meltwater equivalent should be interpreted as a potential w
 
 The category `Unattributed residual` should not be interpreted as precipitation. It represents the fraction of lake water storage increase not explicitly attributed in this dataset.
 
+## DOI
+
+https://doi.org/10.5281/zenodo.21203314
+
 ## Suggested citation
 
-To be updated after manuscript publication and DOI registration.
+Please cite this dataset using the Zenodo DOI: https://doi.org/10.5281/zenodo.21203314. The manuscript citation should be added after publication.
 
 ## License
 
@@ -56,3 +60,8 @@ Code is released under the MIT License.
 ## Contact
 
 To be completed by the corresponding author before public release.
+
+## GitHub repository URL
+
+https://github.com/sona01012345-bot/QTP-cryosphere-lake-attribution
+
