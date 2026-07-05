@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "QTP cryosphere–lake attribution dataset"
+message: "If you use this dataset, please cite the manuscript and this repository."
+type: dataset
+authors:
+  - family-names: Song
+    given-names: Kuo
+  - family-names: Li
+    given-names: Xu
+  - family-names: Zhang
+    given-names: Zhendong
+  - family-names: Tang
+    given-names: Qiuhong
+abstract: "Catchment-scale attribution dataset for potential ground-ice meltwater equivalent, glacier meltwater equivalent, and lake water storage increase in the endorheic basin of the Qinghai–Tibet Plateau during 2017–2022."
+keywords:
+  - Qinghai-Tibet Plateau
+  - permafrost degradation
+  - ground-ice meltwater
+  - glacier mass loss
+  - lake water storage
+  - SBAS-InSAR
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-05-29"
+repository-code: "https://github.com/<your-username>/QTP-cryosphere-lake-attribution"
+doi: "10.5281/zenodo.xxxxxxx"

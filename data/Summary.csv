@@ -1,0 +1,37 @@
+﻿Metric,Value,Unit,Source/Formula
+Catchments,225,count,Unique catchment_id in S1_Catchment_Stats
+Lakes,299,count,Raw lake-level rows in Raw_Lake_Rows
+Study period,2017-2022,year,Remote-sensing observation period
+Lake storage increase,10.869364331809654,Gt yr-1,Source summary value; equals 10869.364 mcm yr-1
+Potential ground-ice meltwater,1.5565144508554685,Gt yr-1,Potential meltwater equivalent derived from InSAR-based thaw subsidence
+Glacier meltwater equivalent,1.7128364164688814,Gt yr-1,Glacier water-equivalent mass loss aggregated over catchments
+Ground-ice contribution,14.320197606223054,%,Potential ground-ice meltwater / lake storage increase * 100
+Glacier contribution,15.75838626971214,%,Glacier meltwater equivalent / lake storage increase * 100
+Total cryospheric contribution,30.078583875935195,%,Ground-ice + glacier contribution
+Unattributed residual,69.9214161240648,%,"Not explicitly attributed; may reflect precipitation, evaporation, groundwater exchange and other processes"
+,,,
+Contribution reliability flag,Catchment count,,
+robust,166,,
+lake_storage_decrease,33,,
+high_ratio,16,,
+small_lake_storage_denominator,8,,
+extreme_ratio,2,,
+,,,
+Recharge type,Catchment count,,
+ground_ice_dominated,84,,
+storage_decrease_not_classified,33,,
+low_cryospheric_contribution,24,,
+glacier_dominated,24,,
+dual_source_high_contribution,23,,
+ground_ice_moderate_contribution,21,,
+glacier_moderate_contribution,8,,
+ground_ice_dominated_with_glacier_mass_gain,6,,
+mixed_moderate_contribution,2,,
+,,,
+Cryosphere data flag,Catchment count,,
+glacier_value_unavailable_or_absent; ground_ice_value_available,115,,
+glacier_value_available; ground_ice_value_available,93,,
+glacier_mass_gain; ground_ice_value_available,7,,
+glacier_value_available; ground_ice_mass_gain_or_uplift,6,,
+glacier_value_unavailable_or_absent; ground_ice_value_unavailable,3,,
+glacier_value_unavailable_or_absent; ground_ice_mass_gain_or_uplift,1,,

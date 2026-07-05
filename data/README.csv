@@ -1,0 +1,15 @@
+﻿Dataset title,Catchment-scale cryosphere-lake attribution statistics for the endorheic basin of the Qinghai-Tibet Plateau
+Recommended manuscript table,Supplementary Table S1
+Study period,2017-2022
+Spatial domain,Endorheic basin of the Qinghai-Tibet Plateau
+Spatial unit,Lake catchment
+Catchments,225
+Lake rows,299
+Core variables,Lake storage change; potential ground-ice meltwater equivalent; glacier meltwater equivalent; contribution ratios; recharge-type classifications; data-quality flags
+Sign convention,Signed cryospheric values < 0 indicate mass/storage loss; positive meltwater equivalents are calculated as water-equivalent contributions. Negative meltwater-equivalent values indicate mass gain/uplift and are flagged.
+Contribution-ratio caveat,"Where lake storage change is small or negative, ratios may be very large or not hydrologically meaningful. Use contribution_reliability_flag when interpreting individual catchments."
+Unit conversion,1000 million m3 yr-1 (mcm yr-1) is approximately 1 Gt yr-1 for water equivalent.
+Open-data note,This workbook is designed for GitHub/Zenodo release. Add repository URL and DOI after deposition.
+License suggestion,CC BY 4.0
+Contact,To be added by the authors
+Repository version,v1.0

@@ -1,0 +1,300 @@
+﻿catchment_type,catchment_id,catchment_name_cn,catchment_name_en,lake_id,lake_name_cn,lake_name_en,lake_storage_change_mcm_yr,catchment_lake_storage_total_mcm_yr,lake_area_km2,catchment_lake_area_total_km2,ground_ice_signed_kg_yr,ground_ice_signed_mcm_yr,blank1,ground_ice_rate_signed,blank2,glacier_signed_kg_yr,glacier_signed_mcm_yr,glacier_rate_signed
+Single Lake_Single Catchment,1,阿克赛钦湖_西北集水区,Ake Saiqin Lake_NE Catchment,3,阿克赛钦湖_西北,Ake Saiqin Lake_NE,3.805957,,21.027721,,-1190355.5,-1.190355,,-0.312761,,-803842558.799571,-0.803843,-0.211206
+Single Lake_Single Catchment,2,阿木错_达尔沃错温集水区,Amu Co_Da'erwocowen Catchment,5,阿木错_达尔沃错温,Amu Co_Da'erwocowen,40.827271,,123.948371,,-12307391,-12.307391,,-0.30145,,-1509679851.33346,-1.50968,-0.036977
+Single Lake_Single Catchment,3,阿其克库勒湖集水区,Aqqikkol Lake Catchment,6,阿其克库勒湖,Aqqikkol Lake,262.690153,,586.288612,,-44630408,-44.630408,,-0.169898,,-3921226924.18392,-3.921227,-0.014927
+Single Lake_Single Catchment,4,阿牙克库木湖集水区,Ayakkum Lake Catchment,9,阿牙克库木湖,Ayakkum Lake,520.905254,,1076.711079,,-68949696,-68.949696,,-0.132365,,-139133305025.175,-139.133305,-0.267099
+Single Lake_Single Catchment,5,昂达尔错集水区,Angdar Co Catchment,10,昂达尔错,Angdar Co,31.765867,,69.966794,,-3665306.75,-3.665307,,-0.115385,,,,
+Single Lake_Single Catchment,6,巴木错集水区,Bamco Catchment,14,巴木错,Bamco,26.673877,,253.981737,,-11857981,-11.857981,,-0.444554,,,,
+Single Lake_Single Catchment,7,捌千错集水区,Baqian Co Catchment,15,捌千错,Baqian Co,13.232975,,16.903324,,-788989.9375,-0.78899,,-0.059623,,,,
+Single Lake_Single Catchment,8,白滩湖集水区,Baitan Lake Catchment,18,白滩湖,Baitan Lake,6.8674,,19.536097,,-3367856.25,-3.367856,,-0.490412,,,,
+Single Lake_Single Catchment,9,白云湖集水区,Baiyun Lake Catchment,19,白云湖,Baiyun Lake,0.101752,,2.84661,,-3923415.25,-3.923415,,-38.558667,,-18672041980.4994,-18.672042,-183.505695
+Single Lake_Single Catchment,10,班戈错集水区,Bangkog Co Catchment,21,班戈错,Bangkog Co,20.295032,,132.024187,,-6117254,-6.117254,,-0.301416,,,,
+Single Lake_Single Catchment,11,半岛湖集水区,Bandao Lake Catchment,23,半岛湖,Bandao Lake,5.506989,,19.205154,,-12052358,-12.052358,,-2.188557,,4616310944.66239,4.616311,0.838264
+Single Lake_Single Catchment,12,北部湖群1集水区,North Lake1 Catchment,25,北部湖群1,North Lake1,1.403548,,11.568605,,-1216051.875,-1.216052,,-0.866413,,,,
+Single Lake_Single Catchment,13,北部湖群2集水区,North Lake2 Catchment,26,北部湖群2,North Lake2,0.146097,,4.169383,,-2709104.5,-2.709105,,-18.543138,,,,
+Single Lake_Single Catchment,14,北部湖群3集水区,North Lake3 Catchment,27,北部湖群3,North Lake3,4.179508,,7.638248,,-601328.1875,-0.601328,,-0.143875,,,,
+Single Lake_Single Catchment,15,北部湖群4集水区,North Lake4 Catchment,28,北部湖群4,North Lake4,4.670344,,14.342101,,-1647867.875,-1.647868,,-0.352836,,,,
+Single Lake_Single Catchment,16,北雷错集水区,Beilei Co Catchment,29,北雷错,Beilei Co,13.815037,,29.362314,,-2026334.625,-2.026335,,-0.146676,,-238034115.726725,-0.238034,-0.01723
+Single Lake_Single Catchment,17,北于湖集水区,Beiyu Lake Catchment,30,北于湖,Beiyu Lake,-1.849226,,17.734933,,-4451768,-4.451768,,2.407368,,,,
+Single Lake_Single Catchment,18,北于湖_东集水区,Beiyu Lake_E Catchment,31,北于湖_东,Beiyu Lake_E,-0.228576,,3.075641,,-1495006.875,-1.495007,,6.540533,,,,
+Single Lake_Single Catchment,19,毕洛错集水区,Biluo Co Catchment,34,毕洛错,Biluo Co,2.088438,,33.533078,,-3772201.5,-3.772201,,-1.806231,,,,
+Single Lake_Single Catchment,20,别若则错集水区,Bero Zeco Catchment,35,别若则错,Bero Zeco,23.86072,,39.479876,,-967717.25,-0.967717,,-0.040557,,-18492776.901668,-0.018493,-0.000775
+Single Lake_Single Catchment,21,布若错集水区,Burog Co Catchment,37,布若错,Burog Co,38.807288,,94.068771,,-346800.4375,-0.3468,,-0.008936,,-9127605098.69997,-9.127605,-0.235203
+Single Lake_Single Catchment,22,仓木错集水区,Cam Co Catchment,41,仓木错,Cam Co,38.599038,,116.513987,,-1903302.5,-1.903302,,-0.04931,,-43102678827.6296,-43.102679,-1.116678
+Single Lake_Single Catchment,23,查波错集水区,Chabo Co Catchment,42,查波错,Chabo Co,18.48963,,55.945153,,-12041386,-12.041386,,-0.651251,,,,
+Single Lake_Single Catchment,24,朝阳湖集水区,Zhaoyang Lake Catchment,44,朝阳湖,Zhaoyang Lake,-26.806842,,70.038438,,-10170397,-10.170397,,0.379396,,,,
+Single Lake_Single Catchment,25,错达日玛集水区,Cuoda Rima Catchment,45,错达日玛,Cuoda Rima,43.233578,,101.760942,,-954410.8125,-0.954411,,-0.022076,,,,
+Single Lake_Single Catchment,26,错鄂集水区,Co Ngoin Catchment,46,错鄂,Co Ngoin,18.79394,,85.663959,,-1887279.5,-1.887279,,-0.10042,,,,
+Single Lake_Single Catchment,27,错尼_吐坡错集水区,Co Nyi_Tupo Co Catchment,49,错尼_吐坡错,Co Nyi_Tupo Co,8.392697,,166.761695,,-8055732,-8.055732,,-0.95985,,,,
+Single Lake_Single Catchment,28,达热布错集水区,Darab Co Catchment,51,达热布错,Darab Co,33.548784,,46.319064,,-4077139,-4.077139,,-0.121529,,-742494577.346526,-0.742495,-0.022132
+Single Lake_Single Catchment,29,达如错集水区,Daru Co Catchment,52,达如错,Daru Co,44.471292,,71.417521,,-1243965.875,-1.243966,,-0.027972,,,,
+Single Lake_Single Catchment,30,达瓦错集水区,Dawa Co Catchment,53,达瓦错,Dawa Co,43.613884,,127.63942,,-1503137.25,-1.503137,,-0.034465,,-6170131938.42885,-6.170132,-0.141472
+Single Lake_Single Catchment,31,达杂迪扎错集水区,Dazadizha Co Catchment,54,达杂迪扎错,Dazadizha Co,4.101438,,24.564331,,-15497756,-15.497756,,-3.778616,,,,
+Single Lake_Single Catchment,32,达杂迪扎错_南集水区,Dazadizha Co_S Catchment,55,达杂迪扎错_南,Dazadizha Co_S,-0.889368,,9.743523,,-1351509.5,-1.351509,,1.519629,,,,
+Single Lake_Single Catchment,33,达杂迪扎错_西南集水区,Dazadizha Co_SW Catchment,56,达杂迪扎错_西南,Dazadizha Co_SW,9.920259,,16.967618,,-2021178.125,-2.021178,,-0.203742,,,,
+Single Lake_Single Catchment,34,达则错_西集水区,Dagze Co_W1 Catchment,58,达则错_西,Dagze Co_W1,-2.08523,,12.077597,,-1700685.625,-1.700686,,0.815586,,-250501929.209031,-0.250502,0.120132
+Single Lake_Single Catchment,35,打加错集水区,Daggyai Co Catchment,59,打加错,Daggyai Co,54.004571,,117.139843,,-816297.4375,-0.816297,,-0.015115,,-1903786103.26419,-1.903786,-0.035252
+Single Lake_Single Catchment,36,打加错_北集水区,Daggyai Co_N Catchment,60,打加错_北,Daggyai Co_N,0.184832,,6.362406,,-543999.0625,-0.543999,,-2.943203,,-5242010510.41989,-5.242011,-28.360895
+Single Lake_Single Catchment,37,当穹错集水区,Dangqiong Co Catchment,62,当穹错,Dangqiong Co,17.668894,,67.090243,,-1031887.125,-1.031887,,-0.058401,,-1043600841.79947,-1.043601,-0.059064
+Single Lake_Single Catchment,38,当惹雍错集水区,Tangra Yumco Catchment,63,当惹雍错,Tangra Yumco,448.813266,,854.128781,,763065.8125,0.763066,,0.0017,,-46987607589.8254,-46.987608,-0.104693
+Single Lake_Single Catchment,39,得雨湖集水区,Deyu Lake Catchment,64,得雨湖,Deyu Lake,25.056238,,68.914314,,-1302224.875,-1.302225,,-0.051972,,,,
+Single Lake_Single Catchment,40,东恰错集水区,Dongka Co Catchment,66,东恰错,Dongka Co,29.613572,,74.297404,,-3693682.25,-3.693682,,-0.124729,,,,
+Single Lake_Single Catchment,41,东月湖集水区,Dongyue Lake Catchment,67,东月湖,Dongyue Lake,12.621846,,32.317047,,-2639824.25,-2.639824,,-0.209147,,-162468003.928719,-0.162468,-0.012872
+Single Lake_Single Catchment,42,懂错集水区,Dung Co Catchment,69,懂错,Dung Co,29.24904,,150.927096,,-2039896.875,-2.039897,,-0.069742,,,,
+Single Lake_Single Catchment,43,独立石湖集水区,Dulishi Lake Catchment,73,独立石湖,Dulishi Lake,17.799589,,103.861206,,-6302988.5,-6.302988,,-0.354109,,-51211791.644281,-0.051212,-0.0028770000000000002
+Single Lake_Single Catchment,44,多格错仁集水区,Dogai Coring Catchment,75,多格错仁,Dogai Coring,92.490573,,506.676575,,-17684602,-17.684602,,-0.191204,,-39657166361.8545,-39.657166,-0.42877
+Single Lake_Single Catchment,45,多格错仁强错集水区,Dogaicoring Qangco Catchment,76,多格错仁强错,Dogaicoring Qangco,204.590262,,465.826503,,-11714512,-11.714512,,-0.057258,,-19616401463.3439,-19.616401,-0.095881
+Single Lake_Single Catchment,46,多玛错集水区,Duoma Co Catchment,77,多玛错,Duoma Co,8.596548,,16.635795,,-1979786.25,-1.979786,,-0.2303,,,,
+Single Lake_Single Catchment,47,多玛错_北集水区,Duoma Co_N Catchment,78,多玛错_北,Duoma Co_N,1.954667,,5.558641,,-1434127,-1.434127,,-0.733694,,,,
+Single Lake_Single Catchment,48,鄂雅错集水区,Ngoinyar Coqung Catchment,79,鄂雅错,Ngoinyar Coqung,53.93887,,107.929862,,15085.585938,0.015086,,0.00028,,-4925022126.76962,-4.925022,-0.091307
+Single Lake_Single Catchment,49,嘎尔孔茶卡集水区,Garkung Caka Catchment,80,嘎尔孔茶卡,Garkung Caka,23.77684,,79.984453,,-8096581.5,-8.096581,,-0.340524,,-59806981.257181,-0.059807,-0.002515
+Single Lake_Single Catchment,50,嘎尔孔茶卡_北集水区,Garkung Caka_N Catchment,81,嘎尔孔茶卡_北,Garkung Caka_N,-0.007448,,2.741473,,-860480.4375,-0.86048,,115.525677,,,,
+Single Lake_Single Catchment,51,尕阿错集水区,Ga'a Co Catchment,83,尕阿错,Ga'a Co,8.76267,,14.178777,,-1242230.625,-1.242231,,-0.141764,,,,
+Single Lake_Single Catchment,52,冈玛错集水区,Gangma Co Catchment,84,冈玛错,Gangma Co,9.98614,,20.634933,,-2366879,-2.366879,,-0.237016,,,,
+Single Lake_Single Catchment,53,冈玛错_东集水区,Gangma Co_E Catchment,85,冈玛错_东,Gangma Co_E,-7.94373,,16.498933,,-10040454,-10.040454,,1.263947,,,,
+Single Lake_Single Catchment,54,冈玛错_西集水区,Gangma Co_W Catchment,86,冈玛错_西,Gangma Co_W,1.200522,,12.411365,,-369853.5625,-0.369854,,-0.308077,,,,
+Single Lake_Single Catchment,55,冈塘错集水区,Gangtang Co Catchment,87,冈塘错,Gangtang Co,5.46391,,17.104696,,1802357.25,1.802357,,0.329866,,-693802949.272322,-0.693803,-0.126979
+Single Lake_Single Catchment,56,戈木茶卡集水区,Gemu Caka Catchment,89,戈木茶卡,Gemu Caka,4.192892,,75.426085,,-29533286,-29.533286,,-7.043654,,-1260977855.09033,-1.260978,-0.300742
+Single Lake_Single Catchment,57,果根错集水区,Guogen Co Catchment,93,果根错,Guogen Co,25.512379,,59.258225,,-6801354.5,-6.801354,,-0.26659,,,,
+Single Lake_Single Catchment,58,果普错集水区,Gopug Co Catchment,95,果普错,Gopug Co,25.822001,,70.873871,,-2478085,-2.478085,,-0.095968,,-13935786482.9626,-13.935786,-0.539687
+Single Lake_Single Catchment,59,海丁诺尔湖集水区,Haidingnuo'er Catchment,96,海丁诺尔湖,Haidingnuo'er,2.429004,,55.684621,,-10844809,-10.844809,,-4.464714,,,,
+Single Lake_Single Catchment,60,荷花湖集水区,Hehua Lake Catchment,97,荷花湖,Hehua Lake,38.148787,,33.95752,,-2681238.25,-2.681238,,-0.070284,,,,
+Single Lake_Single Catchment,61,黑石北湖集水区,Heishi North Lake Catchment,98,黑石北湖,Heishi North Lake,88.896793,,128.758907,,-11418184,-11.418184,,-0.128443,,12853210426.3545,12.85321,0.144586
+Single Lake_Single Catchment,62,恒梁湖集水区,Hengliang Lake Catchment,99,恒梁湖,Hengliang Lake,14.378702,,27.748831,,-167540.53125,-0.167541,,-0.011652,,,,
+Single Lake_Single Catchment,63,加木称错集水区,Jiamucheng Co Catchment,100,加木称错,Jiamucheng Co,7.250172,,35.507722,,-305004.71875,-0.305005,,-0.042069,,,,
+Single Lake_Single Catchment,64,甲多错集水区,Jiaduo Co Catchment,101,甲多错,Jiaduo Co,22.203474,,45.254509,,-2035217.5,-2.035217,,-0.091662,,,,
+Single Lake_Single Catchment,65,江错集水区,Jiang Co Catchment,105,江错,Jiang Co,8.942416,,40.585268,,-879298.3125,-0.879298,,-0.098329,,,,
+Single Lake_Single Catchment,66,节约湖集水区,Jieyue Lake Catchment,107,节约湖,Jieyue Lake,2.170481,,19.551007,,-1827539.5,-1.827539,,-0.841997,,,,
+Single Lake_Single Catchment,67,杰萨错集水区,Gyesar Co Catchment,108,杰萨错,Gyesar Co,-21.255531,,136.348753,,-1532264.25,-1.532264,,0.072088,,-10909318933.6432,-10.909319,0.513246
+Single Lake_Single Catchment,68,结则茶卡集水区,Jieze Caka Catchment,109,结则茶卡,Jieze Caka,149.531037,,120.419019,,-3528485,-3.528485,,-0.023597,,-10881871813.0387,-10.881872,-0.072773
+Single Lake_Single Catchment,69,鲸鱼湖集水区,Jingyu Lake Catchment,110,鲸鱼湖,Jingyu Lake,236.673636,,385.408661,,-12529066,-12.529066,,-0.052938,,-10204822597.8018,-10.204823,-0.043118
+Single Lake_Single Catchment,70,喀湖错集水区,Kahu Co Catchment,112,喀湖错,Kahu Co,12.894146,,35.714602,,-10725646,-10.725646,,-0.831823,,-314718281.164492,-0.314718,-0.024408
+Single Lake_Single Catchment,71,喀湖错_南集水区,Kahu Co_S Catchment,113,喀湖错_南,Kahu Co_S,9.463956,,12.8898,,-264039.65625,-0.26404,,-0.0279,,,,
+Single Lake_Single Catchment,72,康如茶卡集水区,Kangru Caka Catchment,114,康如茶卡,Kangru Caka,4.500158,,18.304959,,-1308682.875,-1.308683,,-0.290808,,-3361240685.33621,-3.361241,-0.746916
+Single Lake_Single Catchment,73,可考湖集水区,Kekao Lake Catchment,115,可考湖,Kekao Lake,55.597688,,85.954071,,-1660544.625,-1.660545,,-0.029867,,,,
+Single Lake_Single Catchment,74,克其克库木库勒集水区,Keqikekumukol Lake Catchment,117,克其克库木库勒,Keqikekumukol Lake,-47.946683,,14.71573,,-1703497,-1.703497,,0.035529,,,,
+Single Lake_Single Catchment,75,孔孔茶卡集水区,Kongkong Caka Catchment,119,孔孔茶卡,Kongkong Caka,14.496142,,51.485594,,-1107972.125,-1.107972,,-0.076432,,,,
+Single Lake_Single Catchment,76,昆楚克错集水区,Angshang Co Catchment,122,昆楚克错,Angshang Co,9.898633,,30.827262,,-1945597.25,-1.945597,,-0.196552,,-1759516869.33604,-1.759517,-0.177754
+Single Lake_Single Catchment,77,拉布错集水区,Labu Co Catchment,125,拉布错,Labu Co,5.334264,,18.55362,,-1694849.125,-1.694849,,-0.317729,,,,
+Single Lake_Single Catchment,78,拉果错集水区,Lagkor Co Catchment,126,拉果错,Lagkor Co,154.703381,,101.086732,,-1885753.5,-1.885753,,-0.012189,,-1039101356.76349,-1.039101,-0.006717
+Single Lake_Single Catchment,79,拉果错_西南集水区,Lagkor Co_SW Catchment,127,拉果错_西南,Lagkor Co_SW,2.301082,,7.607065,,-404887.40625,-0.404887,,-0.175955,,,,
+Single Lake_Single Catchment,80,拉顺湖_西集水区,Lashun Lake_W Catchment,129,拉顺湖_西,Lashun Lake_W,-4.95347,,13.720755,,-11116843,-11.116843,,2.244254,,,,
+Single Lake_Single Catchment,81,拉相错集水区,Laxiang Co Catchment,130,拉相错,Laxiang Co,0.973258,,35.431311,,-4710062,-4.710062,,-4.839482,,,,
+Single Lake_Single Catchment,82,拉雄错集水区,Laxiong Co Catchment,131,拉雄错,Laxiong Co,40.03268,,73.717991,,-1758357.75,-1.758358,,-0.043923,,-1280362122.61343,-1.280362,-0.031983
+Single Lake_Single Catchment,83,勒斜武担湖集水区,Lexiewudan Co Catchment,132,勒斜武担湖,Lexiewudan Co,173.155389,,293.296472,,-3488164.5,-3.488164,,-0.020145,,-15212789353.3816,-15.212789,-0.087856
+Single Lake_Single Catchment,84,列腾格湖集水区,Lietengge Lake Catchment,133,列腾格湖,Lietengge Lake,-7.573139,,21.655689,,-3319742,-3.319742,,0.438357,,-3448431115.22973,-3.448431,0.45535
+Single Lake_Single Catchment,85,令戈错集水区,Lingguo Co Catchment,134,令戈错,Lingguo Co,75.977052,,141.232188,,-3006210.5,-3.00621,,-0.039567,,-58473282871.3395,-58.473283,-0.769618
+Single Lake_Single Catchment,86,龙尾湖集水区,Longwei Lake Catchment,136,龙尾湖,Longwei Lake,7.37137,,61.319548,,-4911213,-4.911213,,-0.666255,,,,
+Single Lake_Single Catchment,87,鲁玛江冬错集水区,Lumajiangdong Co Catchment,138,鲁玛江冬错,Lumajiangdong Co,111.306545,,401.164825,,-21001922,-21.001922,,-0.188685,,-37223359090.9359,-37.223359,-0.334422
+Single Lake_Single Catchment,88,鲁玛扎错_东集水区,Luma Chagco_E Catchment,140,鲁玛扎错_东,Luma Chagco_E,0,,3.024874,,-533205.75,-0.533206,,,,,,
+Single Lake_Single Catchment,89,玛尔果茶卡集水区,Margog Caka Catchment,143,玛尔果茶卡,Margog Caka,8.140989,,94.633404,,-12799774,-12.799774,,-1.572263,,-3649147555.77588,-3.649148,-0.448244
+Single Lake_Single Catchment,90,玛日埃错集水区,Mari'ai Co Catchment,145,玛日埃错,Mari'ai Co,4.207639,,8.033549,,-673653.125,-0.673653,,-0.160102,,,,
+Single Lake_Single Catchment,91,玛耶错集水区,Maye Co Catchment,146,玛耶错,Maye Co,1.981997,,8.068995,,-2127339.25,-2.127339,,-1.073331,,,,
+Single Lake_Single Catchment,92,曼冬错集水区,Mandong Co Catchment,148,曼冬错,Mandong Co,40.876843,,58.677422,,,,,,,,,
+Single Lake_Single Catchment,93,芒错集水区,Mang Co Catchment,149,芒错,Mang Co,9.506836,,13.606571,,-2653531,-2.653531,,-0.279118,,-330117809.266341,-0.330118,-0.034724
+Single Lake_Single Catchment,94,美日切错集水区,Meiriqie Co Catchment,151,美日切错,Meiriqie Co,36.63873,,106.980306,,-5029240.5,-5.02924,,-0.137266,,-5374409018.55619,-5.374409,-0.146687
+Single Lake_Single Catchment,95,明镜湖集水区,Mingjing Lake Catchment,152,明镜湖,Mingjing Lake,88.584993,,141.813624,,-3109628.25,-3.109628,,-0.035103,,,,
+Single Lake_Single Catchment,96,姆错集水区,Mon Co Catchment,153,姆错,Mon Co,18.829855,,149.911322,,192348,0.192348,,0.010215,,-981009026.476872,-0.981009,-0.052099
+Single Lake_Single Catchment,97,木地错集水区,Mudi Co Catchment,154,木地错,Mudi Co,2.868008,,4.798997,,-697058,-0.697058,,-0.243046,,,,
+Single Lake_Single Catchment,98,木松错集水区,Musong Co Catchment,157,木松错,Musong Co,4.341453,,17.657707,,-1428997.75,-1.428998,,-0.329152,,,,
+Single Lake_Single Catchment,99,木松错_西集水区,Musong Co_W Catchment,158,木松错_西,Musong Co_W,-2.281208,,4.199274,,-334558.5,-0.334558,,0.146658,,,,
+Single Lake_Single Catchment,100,纳卡错集水区,Naka Co Catchment,160,纳卡错,Naka Co,2.337924,,27.788725,,-5629528,-5.629528,,-2.407918,,,,
+Single Lake_Single Catchment,101,纳木错集水区,Nam Co Catchment,162,纳木错,Nam Co,387.594505,,2026.913818,,-14919776,-14.919776,,-0.038493,,-129990070578.553,-129.990071,-0.335376
+Single Lake_Single Catchment,102,乃日平错集水区,Neri Punco Catchment,164,乃日平错,Neri Punco,21.055894,,91.510682,,-1747426,-1.747426,,-0.08299,,-57910448.287808,-0.05791,-0.00275
+Single Lake_Single Catchment,103,南扎错集水区,Nanzha Co Catchment,165,南扎错,Nanzha Co,6.194431,,27.220201,,-9797808,-9.797808,,-1.581712,,,,
+Single Lake_Single Catchment,104,南扎错_南集水区,Nanzha Co_S Catchment,166,南扎错_南,Nanzha Co_S,13.940769,,15.617064,,-687851.6875,-0.687852,,-0.049341,,,,
+Single Lake_Single Catchment,105,聂耳错集水区,Nyer Co Catchment,167,聂耳错,Nyer Co,0.650972,,32.079379,,-6196353.5,-6.196353,,-9.518618,,,,
+Single Lake_Single Catchment,106,宁错集水区,Ning Co Catchment,168,宁错,Ning Co,0.277638,,16.731364,,-3980577.25,-3.980577,,-14.337285,,-488675603.520452,-0.488676,-1.760117
+Single Lake_Single Catchment,107,宁错_东南集水区,Ning Co_SE1 Catchment,169,宁错_东南,Ning Co_SE,-0.673684,,7.966824,,-1323370.625,-1.323371,,1.964379,,,,
+Single Lake_Single Catchment,108,诺尔玛错集水区,Norma Co Catchment,171,诺尔玛错,Norma Co,43.712287,,88.566521,,-629595.875,-0.629596,,-0.014403,,-3874853607.99676,-3.874854,-0.088644
+Single Lake_Single Catchment,109,欧错集水区,Ou Co Catchment,172,欧错,Ou Co,4.711424,,20.383259,,-433018,-0.433018,,-0.091908,,-3288299934.9851,-3.2883,-0.697942
+Single Lake_Single Catchment,110,帕龙错集水区,Palung Co Catchment,173,帕龙错,Palung Co,65.738484,,152.424345,,-407607.6875,-0.407608,,-0.0062,,-42219383407.9211,-42.219383,-0.642232
+Single Lake_Single Catchment,111,朋彦错集水区,Pongyin Co Catchment,174,朋彦错,Pongyin Co,48.084761,,80.789374,,-1187586,-1.187586,,-0.024698,,,,
+Single Lake_Single Catchment,112,琵琶湖_西南集水区,Pipa Lake_SW Catchment,177,琵琶湖_西南,Pipa Lake_SW,-2.505957,,12.208061,,-2812433,-2.812433,,1.122299,,,,
+Single Lake_Single Catchment,113,普嘎错集水区,Puga Co Catchment,180,普嘎错,Puga Co,14.411736,,44.092535,,-2117468.5,-2.117468,,-0.146927,,,,
+Single Lake_Single Catchment,114,普让茶卡集水区,Purang Caka Catchment,181,普让茶卡,Purang Caka,0.007815,,1.385859,,-17335278,-17.335278,,-2218.306657,,-2069559251.64197,-2.069559,-264.830888
+Single Lake_Single Catchment,115,瀑赛尔错集水区,Pusai'er Co Catchment,182,瀑赛尔错,Pusai'er Co,13.873962,,33.384316,,-1870682.25,-1.870682,,-0.134834,,,,
+Single Lake_Single Catchment,116,其香错集水区,Kyebxang Co Catchment,183,其香错,Kyebxang Co,70.753592,,190.300144,,-6866258,-6.866258,,-0.097045,,,,
+Single Lake_Single Catchment,117,恰尔嘎木错集水区,Qiagang Co Catchment,185,恰尔嘎木错,Qiagang Co,20.084768,,48.146584,,-1283706.25,-1.283706,,-0.063914,,,,
+Single Lake_Single Catchment,118,恰贡错集水区,Qagong Co Catchment,186,恰贡错,Qagong Co,13.951193,,33.824463,,-1964969,-1.964969,,-0.140846,,,,
+Single Lake_Single Catchment,119,切里错集水区,Qieli Co Catchment,188,切里错,Qieli Co,4.091487,,12.518672,,-286857.21875,-0.286857,,-0.070111,,,,
+Single Lake_Single Catchment,120,清澈湖_骆驼湖集水区,Qingche Lake_Luotuo Lake Catchment,189,清澈湖_骆驼湖,Qingche Lake_Luotuo Lake,17.429456,,145.283531,,-1930991,-1.930991,,-0.110789,,-9705946753.21967,-9.705947,-0.55687
+Single Lake_Single Catchment,121,确旦错集水区,Qoiden Co Catchment,190,确旦错,Qoiden Co,-10.33121,,34.9281,,-3377379,-3.377379,,0.32691,,,,
+Single Lake_Single Catchment,122,热觉茶卡集水区,Rejue Caka Catchment,192,热觉茶卡,Rejue Caka,12.716619,,35.892855,,-3321017.25,-3.321017,,-0.261156,,-5179856004.96019,-5.179856,-0.40733
+Single Lake_Single Catchment,123,热那错集水区,Rena Co Catchment,193,热那错,Rena Co,18.463878,,22.929916,,-4769851.5,-4.769851,,-0.258334,,,,
+Single Lake_Single Catchment,124,仁青休布错集水区,Rinqin Xubco Catchment,196,仁青休布错,Rinqin Xubco,125.077634,,194.668061,,105922.46875,0.105922,,0.000847,,-67077484218.9879,-67.077484,-0.536287
+Single Lake_Single Catchment,125,日干配错集水区,Rigain Punco Catchment,197,日干配错,Rigain Punco,26.149156,,45.172304,,-6713547,-6.713547,,-0.25674,,,,
+Single Lake_Single Catchment,126,若拉错集水区,Rola Co Catchment,199,若拉错,Rola Co,92.310658,,240.753819,,-14661378,-14.661378,,-0.158826,,-2354814065.51466,-2.354814,-0.02551
+Single Lake_Single Catchment,127,萨利吉勒干南库勒湖集水区,Salijileigannankol Lake Catchment,200,萨利吉勒干南库勒湖,Salijileigannankol Lake,-4.692235,,69.254997,,-1619622.625,-1.619623,,0.345171,,-3836166886.05352,-3.836167,0.817556
+Single Lake_Single Catchment,128,三岛湖_玉环湖集水区,Sandao Lake_Yuhuan Lake Catchment,202,三岛湖_玉环湖,Sandao Lake_Yuhuan Lake,-1.699216,,62.674774,,-9112821,-9.112821,,5.362958,,,,
+Single Lake_Single Catchment,129,色喀执错集水区,Sekezhi Co Catchment,203,色喀执错,Sekezhi Co,13.285274,,23.885263,,-699742.75,-0.699743,,-0.052671,,-2784222344.6275,-2.784222,-0.209572
+Single Lake_Single Catchment,130,申错集水区,Shen Co Catchment,205,申错,Shen Co,3.07185,,49.172409,,-386947.21875,-0.386947,,-0.125966,,,,
+Single Lake_Single Catchment,131,胜利湖集水区,Shengli Lake Catchment,206,胜利湖,Shengli Lake,1.504043,,49.081614,,-12098217,-12.098217,,-8.043798,,,,
+Single Lake_Single Catchment,132,胜利湖_西集水区,Shengli Lake_W Catchment,207,胜利湖_西,Shengli Lake_W,-3.496918,,12.094404,,-4896228,-4.896228,,1.400155,,908571231.915577,0.908571,-0.259821
+Single Lake_Single Catchment,133,松木希错集水区,Songmuxi Co Catchment,208,松木希错,Songmuxi Co,10.933133,,33.486593,,-4595862.5,-4.595862,,-0.420361,,-37255890117.1328,-37.25589,-3.407613
+Single Lake_Single Catchment,134,唢呐湖集水区,Suona Lake Catchment,209,唢呐湖,Suona Lake,-1.798739,,28.010914,,-5205278,-5.205278,,2.893848,,-1710790294.60638,-1.71079,0.951105
+Single Lake_Single Catchment,135,太平湖集水区,Taiping Lake Catchment,212,太平湖,Taiping Lake,12.081128,,30.823197,,-324524.4375,-0.324524,,-0.026862,,,,
+Single Lake_Single Catchment,136,太平南湖集水区,Taipingnan Lake Catchment,213,太平南湖,Taipingnan Lake,6.472105,,21.2553,,-485586.5625,-0.485587,,-0.075028,,,,
+Single Lake_Single Catchment,137,桃湖集水区,Tao Lake Catchment,214,桃湖,Tao Lake,6.152068,,38.63672,,-1450005.875,-1.450006,,-0.235694,,,,
+Single Lake_Single Catchment,138,托和平错2集水区,Tuoheping Co2 Catchment,216,托和平错2,Tuoheping Co2,15.307889,,54.010323,,-5917084.5,-5.917084,,-0.386538,,,,
+Single Lake_Single Catchment,139,万安湖集水区,Wan'an Lake Catchment,217,万安湖,Wan'an Lake,4.729242,,19.754297,,-4606340.5,-4.60634,,-0.974012,,,,
+Single Lake_Single Catchment,140,围山湖集水区,Weishan Lake Catchment,220,围山湖,Weishan Lake,14.758274,,62.182415,,-3049373,-3.049373,,-0.206621,,,,
+Single Lake_Single Catchment,141,温泉错_北集水区,Hot Spring Lake_N Catchment,222,温泉错_北,Hot Spring Lake_N,-5.704608,,12.793874,,-2835490,-2.83549,,0.497053,,,,
+Single Lake_Single Catchment,142,乌兰乌拉湖集水区,Wulanwula Lake Catchment,225,乌兰乌拉湖,Wulanwula Lake,386.260624,,697.717289,,-13023806,-13.023806,,-0.033718,,-7360625372.45501,-7.360625,-0.019056
+Single Lake_Single Catchment,143,西金乌兰湖集水区,Xijir Ulan Lake Catchment,228,西金乌兰湖,Xijir Ulan Lake,291.75705,,606.385178,,-13821302,-13.821302,,-0.047373,,-16106236683.0629,-16.106237,-0.055204
+Single Lake_Single Catchment,144,虾别错集水区,Xiabie Co Catchment,229,虾别错,Xiabie Co,17.003022,,21.84575,,-119710.75,-0.119711,,-0.007041,,,,
+Single Lake_Single Catchment,145,吓嘎错集水区,Xiaga Co Catchment,230,吓嘎错,Xiaga Co,-2.897495,,27.540005,,-21188544,-21.188544,,7.312712,,,,
+Single Lake_Single Catchment,146,仙鹤湖集水区,Xianhe Lake Catchment,231,仙鹤湖,Xianhe Lake,41.024133,,61.795815,,-4137476.25,-4.137476,,-0.100855,,-258304170.087588,-0.258304,-0.006296
+Single Lake_Single Catchment,147,仙鹤湖_西集水区,Xianhe Lake_W Catchment,232,仙鹤湖_西,Xianhe Lake_W,5.781167,,17.315332,,-3662819.75,-3.66282,,-0.633578,,-165501297.382429,-0.165501,-0.028628
+Single Lake_Single Catchment,148,向阳湖集水区,Xiangyang Lake Catchment,233,向阳湖,Xiangyang Lake,57.022751,,136.247238,,-3652068,-3.652068,,-0.064046,,-1491348660.59052,-1.491349,-0.026154
+Single Lake_Single Catchment,149,肖茶卡集水区,Xiao Caka Catchment,234,肖茶卡,Xiao Caka,16.727849,,41.791559,,-6895940,-6.89594,,-0.412243,,,,
+Single Lake_Single Catchment,150,徐果错集水区,Xuguo Co Catchment,237,徐果错,Xuguo Co,29.469235,,38.770302,,-3038720.25,-3.03872,,-0.103115,,,,
+Single Lake_Single Catchment,151,许如错集水区,Xuru Co Catchment,238,许如错,Xuru Co,95.725123,,211.945552,,1613347,1.613347,,0.016854,,-15156464608.5076,-15.156465,-0.158333
+Single Lake_Single Catchment,152,许如错_东南集水区,Xuru Co_SE Catchment,239,许如错_东南,Xuru Co_SE,7.125435,,22.851353,,144127.78125,0.144128,,0.020227,,,,
+Single Lake_Single Catchment,153,雪环湖集水区,Xuehuan Lake Catchment,240,雪环湖,Xuehuan Lake,8.56034,,51.711706,,-4107292,-4.107292,,-0.479805,,,,
+Single Lake_Single Catchment,154,雪环湖_南集水区,Xuehuan Lake_S Catchment,241,雪环湖_南,Xuehuan Lake_S,2.777362,,5.459668,,-816226,-0.816226,,-0.293885,,,,
+Single Lake_Single Catchment,155,雪环湖_西集水区,Xuehuan Lake_W Catchment,242,雪环湖_西,Xuehuan Lake_W,-3.87078,,16.954083,,-7608646.5,-7.608646,,1.965663,,,,
+Single Lake_Single Catchment,156,雪景湖集水区,Xuejing Lake Catchment,243,雪景湖,Xuejing Lake,44.60365,,94.239632,,-7889054,-7.889054,,-0.17687,,-1120314680.40837,-1.120315,-0.025117
+Single Lake_Single Catchment,157,雪莲湖集水区,Xuelian Lake Catchment,244,雪莲湖,Xuelian Lake,11.85053,,55.075432,,-23027.675781,-0.023028,,-0.001943,,-22329080.608085,-0.022329,-0.001884
+Single Lake_Single Catchment,158,雪梅湖集水区,Xuemei Lake Catchment,245,雪梅湖,Xuemei Lake,51.157942,,74.609619,,-4127916.5,-4.127916,,-0.08069,,,,
+Single Lake_Single Catchment,159,雪源湖集水区,Xueyuan Lake Catchment,246,雪源湖,Xueyuan Lake,12.495159,,28.455657,,-335416.5,-0.335417,,-0.026844,,-12554101177.5866,-12.554101,-1.004717
+Single Lake_Single Catchment,160,雅根错集水区,Yaggain Co Catchment,248,雅根错,Yaggain Co,41.709407,,51.182994,,-2209628.5,-2.209628,,-0.052977,,-6068783268.30081,-6.068783,-0.145502
+Single Lake_Single Catchment,161,雅根查错集水区,Yaggainca Co Catchment,247,雅根查错,Yaggainca Co,21.885861,,159.032175,,-12954899,-12.954899,,-0.59193,,,,
+Single Lake_Single Catchment,162,亚克错集水区,Yake Co Catchment,249,亚克错,Yake Co,40.314044,,31.104121,,-4003202,-4.003202,,-0.0993,,,,
+Single Lake_Single Catchment,163,盐湖集水区,Yan Lake Catchment,252,盐湖,Yan Lake,255.195718,,188.37661,,-6234497.5,-6.234497,,-0.02443,,-4512515724.97743,-4.512516,-0.017683
+Single Lake_Single Catchment,164,羊湖集水区,Yanghu Lake Catchment,254,羊湖,Yanghu Lake,67.906297,,192.98516,,-74282472,-74.282472,,-1.093897,,-2490386794.14425,-2.490387,-0.036674
+Single Lake_Single Catchment,165,洋纳朋错集水区,Yangnapeng Co Catchment,255,洋纳朋错,Yangnapeng Co,1.03522,,16.685603,,-405873.21875,-0.405873,,-0.392065,,,,
+Single Lake_Single Catchment,166,依布茶卡_南集水区,Yibug Caka Catchment,256,依布茶卡_南,Yibug Caka,4.902885,,9.578707,,-2360089,-2.360089,,-0.481367,,,,
+Single Lake_Single Catchment,167,依布茶卡_西南集水区,Yinbo Lake Catchment,257,依布茶卡_西南,Yinbo Lake,0.032096,,6.411688,,-230063.171875,-0.230063,,-7.168006,,,,
+Single Lake_Single Catchment,168,依布茶卡湖集水区,Yinlong Co Catchment,258,依布茶卡湖,Yinlong Co,79.128792,,190.737996,,-27704416,-27.704416,,-0.350118,,-4311126321.28558,-4.311126,-0.054482
+Single Lake_Single Catchment,169,银波湖集水区,Yinbo Lake Catchment,259,银波湖,Yinbo Lake,36.786439,,57.754074,,-3110452,-3.110452,,-0.084554,,,,
+Single Lake_Single Catchment,170,饮龙湖集水区,Yinlong Co Catchment,260,饮龙湖,Yinlong Co,9.938802,,18.083389,,-1868395.75,-1.868396,,-0.18799,,,,
+Single Lake_Single Catchment,171,映山湖集水区,Yingshan Lake Catchment,262,映山湖,Yingshan Lake,-0.061716,,1.785636,,-193794.9375,-0.193795,,3.140096,,,,
+Single Lake_Single Catchment,172,映天湖集水区,Yingtian Lake Catchment,263,映天湖,Yingtian Lake,9.739911,,21.607334,,-3256008.5,-3.256008,,-0.334296,,,,
+Single Lake_Single Catchment,173,映天湖_东南集水区,Yingtian Lake_SE Catchment,264,映天湖_东南,Yingtian Lake_SE,-2.328896,,2.702708,,-2297829.25,-2.297829,,0.98666,,,,
+Single Lake_Single Catchment,174,永波湖集水区,Yongbo Lake Catchment,266,永波湖,Yongbo Lake,15.947912,,45.322578,,-1406899.625,-1.4069,,-0.088218,,,,
+Single Lake_Single Catchment,175,永波湖_南集水区,Yongbo Lake Catchment,267,永波湖_南,Yongbo Lake,4.758866,,18.872793,,-915293.375,-0.915293,,-0.192334,,,,
+Single Lake_Single Catchment,176,涌波错_西北集水区,Yongbo Lake_NW Catchment,268,涌波错_西北,Yongbo Lake_NW,10.519771,,28.290045,,-10626765,-10.626765,,-1.010171,,,,
+Single Lake_Single Catchment,177,涌波湖集水区,Yongbo Lake Catchment,269,涌波湖,Yongbo Lake,40.285796,,89.779991,,-9717777,-9.717777,,-0.241221,,8035731202.31188,8.035731,0.199468
+Single Lake_Single Catchment,178,友谊湖集水区,Youyi Lake Catchment,271,友谊湖,Youyi Lake,-0.103169,,10.926166,,-1855081.25,-1.855081,,17.980981,,,,
+Single Lake_Single Catchment,179,玉查错集水区,Yoqag Co Catchment,272,玉查错,Yoqag Co,-0.842683,,8.850865,,-8273180,-8.27318,,9.817671,,,,
+Single Lake_Single Catchment,180,玉盘湖集水区,Yupan Lake Catchment,273,玉盘湖,Yupan Lake,13.299355,,23.533653,,-951361.625,-0.951362,,-0.071534,,,,
+Single Lake_Single Catchment,181,玉液湖集水区,Yuye Lake Catchment,274,玉液湖,Yuye Lake,-7.202183,,148.083171,,-10902511,-10.902511,,1.513779,,-1985829299.91431,-1.985829,0.275726
+Single Lake_Single Catchment,182,园湖集水区,Yuan Lake1 Catchment,275,园湖,Yuan Lake1,11.818986,,16.841888,,-4741075,-4.741075,,-0.401141,,,,
+Single Lake_Single Catchment,183,月亮湖_涟湖集水区,Yueliang Lake Catchment,276,月亮湖_涟湖,Yueliang Lake,23.642412,,90.258812,,-801069.125,-0.801069,,-0.033883,,,,
+Single Lake_Single Catchment,184,赞宗错集水区,Zainzong Co Catchment,279,赞宗错,Zainzong Co,4.08209,,12.1308,,-558694.4375,-0.558694,,-0.136865,,,,
+Single Lake_Single Catchment,185,泽错集水区,Chem Co Catchment,280,泽错,Chem Co,200.984302,,134.198126,,-2301279.5,-2.301279,,-0.01145,,-53536759214.3358,-53.536759,-0.266373
+Single Lake_Single Catchment,186,扎仓茶卡集水区,Chacang Caka Catchment,283,扎仓茶卡,Chacang Caka,-6.833549,,30.284409,,-8546269,-8.546269,,1.250634,,-2062365815.91958,-2.062366,0.3018
+Single Lake_Single Catchment,187,长虹湖集水区,Changhong Lake Catchment,289,长虹湖,Changhong Lake,48.689064,,79.10219,,-9736407,-9.736407,,-0.199971,,53254015.097812,0.053254,0.001094
+Single Lake_Single Catchment,188,长湖集水区,Changhu Lake Catchment,290,长湖,Changhu Lake,30.149928,,55.330597,,-4371064.5,-4.371065,,-0.144978,,-472250321.461178,-0.47225,-0.015663
+Single Lake_Single Catchment,189,长劲湖集水区,Changjing Lake Catchment,291,长劲湖,Changjing Lake,3.774474,,12.606044,,-252340.25,-0.25234,,-0.066854,,,,
+Single Lake_Single Catchment,190,长条湖_东集水区,Changtiao Lake_E Catchment,293,长条湖_东,Changtiao Lake_E,-7.469019,,28.187956,,-11009269,-11.009269,,1.473991,,-200991782.149682,-0.200992,0.02691
+Single Lake_Single Catchment,191,振泉错集水区,Zhenquan Lake Catchment,294,振泉错,Zhenquan Lake,22.41017,,158.424926,,-19380724,-19.380724,,-0.864818,,1310636755.80644,1.310637,0.058484
+Single Lake_Single Catchment,192,直若错集水区,Zhiruo Co Catchment,295,直若错,Zhiruo Co,16.53493,,27.438457,,-2798888.75,-2.798889,,-0.169271,,,,
+Single Lake_Single Catchment,193,兹格塘错集水区,Zige Tangco Catchment,298,兹格塘错,Zige Tangco,63.849823,,245.074433,,-8644282,-8.644282,,-0.135385,,,,
+Tandem Catchment,194,阿克塞钦湖集水区,Ake Saiqin Lake Catchment,2,阿克塞钦湖,Ake Saiqin Lake,73.015441,192.474611,285.079501,559.621263,-47619676,-47.619676,,-0.247408,,-59714866718.5433,-59.714867,-0.310248
+Tandem Catchment,194,阿克塞钦湖集水区,Ake Saiqin Lake Catchment,92,郭扎错,Gozha Co,119.45917,,274.541762,,,,,,,,,
+Tandem Catchment,195,崩则错集水区,Bengze Co Catchment,33,崩则错,Bengze Co,11.28062,17.446432,20.685629,67.455168,-17006342,-17.006342,,-0.974775,,,,
+Tandem Catchment,195,崩则错集水区,Bengze Co Catchment,159,纳江错,Naiqam Co,6.165812,,46.769539,,,,,,,,,
+Tandem Catchment,196,才多茶卡集水区,Cedo Caka Catchment,38,才多茶卡,Cedo Caka,27.367661,41.547026,75.275211,110.497335,-11643026,-11.643026,,-0.280237,,-4873633369.43893,-4.873633,-0.117304
+Tandem Catchment,196,才多茶卡集水区,Cedo Caka Catchment,65,蒂让碧错,Terang Punco,14.179365,,35.222124,,,,,,,,,
+Tandem Catchment,197,甲若错集水区,Jiaruo Co Catchment,71,垌莫错,Dongmo Co,-1.113016,17.944977,13.507458,34.470268,-8103608,-8.103608,,-0.451581,,-552985668.106711,-0.552986,-0.030816
+Tandem Catchment,197,甲若错集水区,Jiaruo Co Catchment,103,甲若错,Jiaruo Co,2.830915,,20.96281,,,,,,,,,
+Tandem Catchment,197,甲若错集水区,Jiaruo Co Catchment,265,佣尖错,Yongjian Co,16.227078,,24.276381,,,,,,,,,
+Tandem Catchment,198,碱水湖集水区,Salt Water Lake Catchment,20,拜惹布错,Bairab Co,-9.811692,48.777531,137.611727,374.508211,-46813796,-46.813796,,-0.959741,,14545447501.2264,14.545448,0.2982
+Tandem Catchment,198,碱水湖集水区,Salt Water Lake Catchment,104,碱水湖,Salt Water Lake,58.589223,,236.896483,,,,,,,,,
+Tandem Catchment,199,可可西里湖集水区,Hoh Xil Lake Catchment,116,可可西里湖,Hoh Xil Lake,284.687162,298.757964,394.834674,501.432529,-3517180,-3.51718,,-0.011773,,-36363404369.4852,-36.363404,-0.121715
+Tandem Catchment,199,可可西里湖集水区,Hoh Xil Lake Catchment,261,饮马湖,Yinma Lake,14.070802,,106.597855,,,,,,,,,
+Tandem Catchment,200,库赛湖集水区,Kusai Lake Catchment,121,库赛湖,Kusai Lake,-22.256805,-110.453413,331.111334,487.000623,-21021986,-21.021986,,0.190324,,-28223415373.4136,-28.223415,0.255523
+Tandem Catchment,200,库赛湖集水区,Kusai Lake Catchment,296,卓乃湖,Zhuonai Lake,-88.196608,,155.889289,,,,,,,,,
+Tandem Catchment,201,拉昂错集水区,Langa Co Catchment,91,公珠错,Kunggyu Co,13.101899,49.291167,59.087381,311.11207,,,,0,,,,
+Tandem Catchment,201,拉昂错集水区,Langa Co Catchment,124,拉昂错,Langa Co,-10.4348,,252.024688,,,,,,,,,
+Tandem Catchment,201,拉昂错集水区,Langa Co Catchment,144,玛旁雍错,Mapam Yumco,46.624068,,416.401145,,,,,,,,,
+Tandem Catchment,202,拉顺湖集水区,Lashun Lake Catchment,128,拉顺湖,Lashun Lake,4.122403,6.342776,23.834445,62.320045,-12013927,-12.013927,,-1.894112,,,,
+Tandem Catchment,202,拉顺湖集水区,Lashun Lake Catchment,236,心湖_东,Xin Lake_E,2.220373,,38.4856,,,,,,,,,
+Tandem Catchment,203,玛尔盖茶卡集水区,Margai Caka Catchment,61,淡水湖,Danshui Lake,0.371662,94.808617,25.599482,342.138155,-39431548,-39.431548,,-0.415907,,-8298653623.23211,-8.298654,-0.087531
+Tandem Catchment,203,玛尔盖茶卡集水区,Margai Caka Catchment,106,江尼茶卡,Jiangni Caka,41.462818,,128.161698,,,,,,,,,
+Tandem Catchment,203,玛尔盖茶卡集水区,Margai Caka Catchment,142,玛尔盖茶卡,Margai Caka,52.974138,,188.376975,,,,,,,,,
+Tandem Catchment,204,美马错集水区,Memar Co Catchment,4,阿鲁错,Aru Co,-16.204948,83.316673,105.968006,289.454688,-2162511,-2.162511,,-0.025955,,-31841251048.1345,-31.841251,-0.382171
+Tandem Catchment,204,美马错集水区,Memar Co Catchment,150,美马错,Memar Co,99.521621,,183.486683,,,,,,,,,
+Tandem Catchment,205,纳克茶卡集水区,Nake Caka Catchment,161,纳克茶卡,Nake Caka,11.655713,14.82942,35.205336,52.388306,-6664013,-6.664013,,-0.449378,,,,
+Tandem Catchment,205,纳克茶卡集水区,Nake Caka Catchment,176,琵琶湖,Pipa Lake,3.173708,,17.18297,,,,,,,,,
+Tandem Catchment,206,纳屋错集水区,Nawu Co Catchment,8,阿翁错_北,A'ong Co_N,-13.053143,-1.736965,9.585951,66.707807,-7832636.5,-7.832636,,4.509382,,-3153878408.62569,-3.153878,1.815741
+Tandem Catchment,206,纳屋错集水区,Nawu Co Catchment,163,纳屋错,Nawu Co,11.316178,,57.121856,,,,,,,,,
+Tandem Catchment,207,蓬错集水区,Pung Co Catchment,32,崩错,Bong Co,34.688112,176.403625,145.485733,327.740792,-2860276.75,-2.860277,,-0.016214,,,SOURCE_ERROR_NAME,-0.086319
+Tandem Catchment,207,蓬错集水区,Pung Co Catchment,175,蓬错,Pung Co,141.715513,,182.255059,,,,,,,,,
+Tandem Catchment,208,仁错贡玛集水区,Ringco Kongma Catchment,111,玖如错,Jiuru Co,2.237946,11.187069,41.530745,239.487765,-6841693,-6.841693,,-0.611572,,,,
+Tandem Catchment,208,仁错贡玛集水区,Ringco Kongma Catchment,194,仁错贡玛,Ringco Kongma,1.012362,,132.10905,,,,,,,,,
+Tandem Catchment,208,仁错贡玛集水区,Ringco Kongma Catchment,195,仁错约玛,Ringco Ogma,7.936762,,65.847971,,,,,,,,,
+Tandem Catchment,209,赛布错集水区,Serbug Co Catchment,102,甲热布错,Gyarab Punco,-14.568424,24.775618,49.286597,149.529224,-2958344.25,-2.958344,,-0.119405,,-3479584944.59364,-3.479585,-0.140444
+Tandem Catchment,209,赛布错集水区,Serbug Co Catchment,201,赛布错,Serbug Co,39.344042,,100.242627,,,,,,,,,
+Tandem Catchment,210,塔若错集水区,Taro Co Catchment,211,塔若错,Taro Co,144.472644,156.900069,488.419541,667.99144,-3938676.25,-3.938676,,-0.025103,,-68711815587.3012,-68.711816,-0.437934
+Tandem Catchment,210,塔若错集水区,Taro Co Catchment,281,扎布耶茶卡,Chabyer Caka,7.128996,,112.861785,,,,,,,,,
+Tandem Catchment,210,塔若错集水区,Taro Co Catchment,282,扎布耶茶卡_南,Chabyer Caka_S,5.298428,,66.710114,,,,,,,,,
+Tandem Catchment,211,长条湖集水区,Changtiao Lake Catchment,215,托和平错1,Tuoheping Co1,-8.953122,19.021797,60.126545,133.48081,-18381042,-18.381042,,-0.966315,,-90601726.507757,-0.090602,-0.004763
+Tandem Catchment,211,长条湖集水区,Changtiao Lake Catchment,292,长条湖,Changtiao Lake,27.97492,,73.354265,,,,,,,,,
+Mixed Catchment,212,昂拉仁错集水区,Ngangla Ringco Catchment,1,阿果错,Argog Co,14.447033,375.546476,62.020584,637.85191,-13969505,-13.969505,,-0.037198,,-81805943730.4824,-81.805944,-0.217832
+Mixed Catchment,212,昂拉仁错集水区,Ngangla Ringco Catchment,12,昂拉仁错,Ngangla Ringco,323.103407,,520.586017,,,,,,,,,
+Mixed Catchment,212,昂拉仁错集水区,Ngangla Ringco Catchment,48,错呐错,Cuona Co,37.996037,,55.245309,,,,,,,,,
+Mixed Catchment,213,昂孜错集水区,Ngangze Co Catchment,13,昂孜错,Ngangze Co,94.078677,107.464612,480.073629,580.482141,-3126805.75,-3.126806,,-0.029096,,-2219634952.53395,-2.219635,-0.020655
+Mixed Catchment,213,昂孜错集水区,Ngangze Co Catchment,141,马尔下错,Ma'erxia Co,13.385936,,100.408512,,,,,,,,,
+Mixed Catchment,214,拔度错集水区,Badu Co Catchment,16,拔度错,Badu co,30.229279,27.95642,86.838772,91.76735,-4409729.5,-4.40973,,-0.157736,,-3412978649.50161,-3.412979,-0.122082
+Mixed Catchment,214,拔度错集水区,Badu Co Catchment,17,拔度错_西,Badu co_W,-2.272858,,4.928578,,,,,,,,,
+Mixed Catchment,215,班公错集水区,Bangong Co Catchment,7,阿翁错,A'ong Co,28.784512,76.40365,74.255515,836.136111,,,,,,,,
+Mixed Catchment,215,班公错集水区,Bangong Co Catchment,22,班公错,Bangong Co,16.927865,,681.569214,,,,,,,,,
+Mixed Catchment,215,班公错集水区,Bangong Co Catchment,123,昆钟错,Kunzhong Co,7.869829,,15.973131,,,,,,,,,
+Mixed Catchment,215,班公错集水区,Bangong Co Catchment,137,芦布错,Lubu Co,-1.40124,,9.054527,,,,,,,,,
+Mixed Catchment,215,班公错集水区,Bangong Co Catchment,191,热邦错,Rebang Co,28.006527,,52.189397,,,,,,,,,
+Mixed Catchment,215,班公错集水区,Bangong Co Catchment,250,亚美错,Yamei Co,-3.783843,,3.094327,,,,,,,,,
+Mixed Catchment,216,邦达错集水区,Bangdag Co Catchment,24,邦达错,Bangdag Co,112.006859,338.933682,166.793244,434.496267,-26896910,-26.89691,,-0.079357,,-10322404827.0572,-10.322405,-0.030456
+Mixed Catchment,216,邦达错集水区,Bangdag Co Catchment,135,龙木错,Lungmu Co,131.308858,,110.931572,,,,,,,,,
+Mixed Catchment,216,邦达错集水区,Bangdag Co Catchment,179,普尔错,Pur Co,42.301215,,39.941628,,,,,,,,,
+Mixed Catchment,216,邦达错集水区,Bangdag Co Catchment,223,窝尔巴错,Orba Co,35.666759,,92.843658,,,,,,,,,
+Mixed Catchment,216,邦达错集水区,Bangdag Co Catchment,224,窝尔巴错_西,Orba Co_W,0.643521,,9.236792,,,,,,,,,
+Mixed Catchment,216,邦达错集水区,Bangdag Co Catchment,277,月牙湖,Yueya Lake,17.00647,,14.749373,,,,,,,,,
+Mixed Catchment,217,才玛尔错集水区,Cemar Co Catchment,39,才玛尔错,Cemar Co,21.321416,14.844035,56.881792,84.302037,-18645958,-18.645958,,-1.256125,,-5157896317.35949,-5.157896,-0.347473
+Mixed Catchment,217,才玛尔错集水区,Cemar Co Catchment,40,才玛尔错_东南,Cemar Co_SE,-5.680102,,10.627607,,,,,,,,,
+Mixed Catchment,217,才玛尔错集水区,Cemar Co Catchment,227,五指湖,Finger Lake,-0.797279,,16.792638,,,,,,,,,
+Mixed Catchment,218,达则错集水区,Dagze Co Catchment,57,达则错,Dagze Co,158.263843,208.41058,338.622647,562.12567,-18324748,-18.324748,,-0.087926,,-23876145415.5729,-23.876145,-0.114563
+Mixed Catchment,218,达则错集水区,Dagze Co Catchment,68,懂布错,Tungpu Co,14.597423,,34.983342,,,,,,,,,
+Mixed Catchment,218,达则错集水区,Dagze Co Catchment,70,冻果错,Tomgo Co,-2.836437,,22.825055,,,,,,,,,
+Mixed Catchment,218,达则错集水区,Dagze Co Catchment,88,戈芒错,Gemang Co,25.360095,,65.302318,,,,,,,,,
+Mixed Catchment,218,达则错集水区,Dagze Co Catchment,210,它日错,Tari Co,-9.214136,,38.398525,,,,,,,,,
+Mixed Catchment,218,达则错集水区,Dagze Co Catchment,286,扎西错_南1,Zhaxi Co_S1,0.422856,,7.324255,,,,,,,,,
+Mixed Catchment,218,达则错集水区,Dagze Co Catchment,287,扎西错_南2,Zhaxi Co_S2,5.113526,,9.013756,,,,,,,,,
+Mixed Catchment,218,达则错集水区,Dagze Co Catchment,288,张乃错,Zhangnai Co,16.70341,,45.655772,,,,,,,,,
+Mixed Catchment,219,多尔索洞集水区,Duo'ersuodong Co Catchment,36,波涛湖,Botao Lake,-20.852822,341.440913,71.637567,1306.875752,-24633032,-24.633032,,-0.072144,,-171597084245.763,-171.597084,-0.502567
+Mixed Catchment,219,多尔索洞集水区,Duo'ersuodong Co Catchment,74,多尔索洞_米提江占木错,Duo'ersuodong Co_Mitijiangzhanmu Co,347.609026,,1101.287979,,,,,,,,,
+Mixed Catchment,219,多尔索洞集水区,Duo'ersuodong Co Catchment,120,孔纳木错,Kongnam Co,8.071174,,33.696719,,,,,,,,,
+Mixed Catchment,219,多尔索洞集水区,Duo'ersuodong Co Catchment,170,诺多错,Nuoduo Co,-2.7788,,56.8971,,,,,,,,,
+Mixed Catchment,219,多尔索洞集水区,Duo'ersuodong Co Catchment,198,日居错,Riju Co,8.476509,,26.708984,,,,,,,,,
+Mixed Catchment,219,多尔索洞集水区,Duo'ersuodong Co Catchment,253,燕子湖,Yanzi Lake,0.915828,,16.647402,,,,,,,,,
+Mixed Catchment,220,鲁玛扎错集水区,Luma Chagco Catchment,139,鲁玛扎错,Luma Chagco,2.04148,3.307483,12.674252,21.062399,-5660871,-5.660871,,-1.711535,,-340334780.695947,-0.340335,-0.102898
+Mixed Catchment,220,鲁玛扎错集水区,Luma Chagco Catchment,299,走构由茶卡,Zougouyou Caka,1.266003,,8.388147,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,43,查藏错,Chacang Co,-0.936587,793.010369,17.905726,4039.923761,-98965336,-98.965336,,-0.124797,,-172916591103.709,-172.916591,-0.218051
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,47,错鄂_时补错,Co Ngoin_ShiBu Co,1.38024,,279.09079,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,90,格仁错,Goren Co,16.359106,,475.978132,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,94,果忙错,Gomang Co,36.378249,,115.169866,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,118,孔错,Kong Co,5.976472,,13.499116,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,155,木地达拉玉错,Mudidalayu Co,4.239516,,23.885203,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,156,木纠错,Mugqu Co,-4.007259,,72.044718,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,187,恰规错,Qiagui Co,-32.960388,,87.995499,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,204,色林错,Selin Co,792.533673,,2437.026166,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,226,吴如错,Urru Co,-10.962983,,348.690238,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,251,亚土错,Yatu Co,-2.824352,,29.379579,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,278,越恰错,Yoqag Co,-9.64703,,66.752269,,,,,,,,,
+Mixed Catchment,221,色林错集水区,Selin Co Catchment,297,孜桂错,Zigu Co,-2.518288,,72.50646,,,,,,,,,
+Mixed Catchment,222,心湖集水区,Xin Lake Catchment,218,万泉湖,Wanquan Lake,-17.146084,-5.641512,70.310713,196.756798,-26550994,-26.550994,,4.706362,,-248080932.212562,-0.248081,0.043974
+Mixed Catchment,222,心湖集水区,Xin Lake Catchment,219,万泉湖_西南,Wanquan Lake_SW,-1.342692,,38.683015,,,,,,,,,
+Mixed Catchment,222,心湖集水区,Xin Lake Catchment,221,温泉错,Hot Spring Lake,0.696645,,12.822228,,,,,,,,,
+Mixed Catchment,222,心湖集水区,Xin Lake Catchment,235,心湖,Xin Lake,12.15062,,74.940842,,,,,,,,,
+Mixed Catchment,223,攸布错集水区,Youbu Co Catchment,82,嘎仁错,Garen Co,-27.823319,59.164629,63.574325,199.107663,-2088509.75,-2.08851,,-0.0353,,-18212179450.2203,-18.212179,-0.307822
+Mixed Catchment,223,攸布错集水区,Youbu Co Catchment,147,麦穷错,Merqung Co,6.785066,,64.753153,,,,,,,,,
+Mixed Catchment,223,攸布错集水区,Youbu Co Catchment,270,攸布错,Youbu Co,80.202882,,70.780184,,,,,,,,,
+Mixed Catchment,224,扎日南木错集水区,Zhari Namco Catchment,11,昂古错,Anggu Co,-5.819559,368.376286,33.242876,1153.544522,-9283455,-9.283455,,-0.025201,,-24286719127.6855,-24.286719,-0.065929
+Mixed Catchment,224,扎日南木错集水区,Zhari Namco Catchment,50,达马孜壤,Damazirang,-12.936903,,31.346476,,,,,,,,,
+Mixed Catchment,224,扎日南木错集水区,Zhari Namco Catchment,178,坡孜错,Pozi Co,11.449121,,28.770864,,,,,,,,,
+Mixed Catchment,224,扎日南木错集水区,Zhari Namco Catchment,184,奇格错,Qige Co,-2.21676,,19.454742,,,,,,,,,
+Mixed Catchment,224,扎日南木错集水区,Zhari Namco Catchment,284,扎日南木错,Zhari Namco,377.900387,,1040.729564,,,,,,,,,
+Mixed Catchment,225,扎西错集水区,Zhaxi Co Catchment,72,洞错,Dong Co,52.33227,83.547686,115.518992,168.769177,-6816796,-6.816796,,-0.081592,,-14789146191.0795,-14.789146,-0.177014
+Mixed Catchment,225,扎西错集水区,Zhaxi Co Catchment,285,扎西错,Zhaxi Co,31.215417,,53.250185,,,,,,,,,

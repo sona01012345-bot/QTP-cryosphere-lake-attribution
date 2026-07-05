@@ -1,0 +1,4 @@
+﻿catchment_id,catchment_name_cn,catchment_name_en,lake_storage_change_gt_yr,ground_ice_meltwater_gt_yr,ground_ice_contribution_pct,glacier_meltwater_gt_yr,glacier_contribution_pct,recharge_type,contribution_reliability_flag,cryosphere_data_flag
+44,多格错仁集水区,Dogai Coring Catchment,0.09249057299999999,0.017684602,19.12043727959173,0.039657165999999994,42.87698163573924,dual_source_high_contribution,robust,glacier_value_available; ground_ice_value_available
+101,纳木错集水区,Nam Co Catchment,0.38759450500000003,0.014919776000000001,3.8493259856715456,0.129990071,33.53764548338991,glacier_dominated,robust,glacier_value_available; ground_ice_value_available
+221,色林错集水区,Selin Co Catchment,0.793010369,0.09896533599999999,12.479702645603112,0.172916591,21.80508575418136,dual_source_high_contribution,robust,glacier_value_available; ground_ice_value_available
